@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zenwel Surabaya - Solusi Reservasi & Kasir Salon</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,sans-serif;background:#ffffff;color:#10233f;line-height:1.5}
+    .w{max-width:56rem;margin:auto;padding:20px}
+    .hero{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:linear-gradient(45deg,#00a884,#079fb0);color:#fff;border-radius:24px;padding:32px}
+    .hero>div{flex:1 1 16rem}
+    .logo-wrap{display:inline-block;background:#fff;padding:8px 14px;border-radius:12px;margin-bottom:16px}
+    .logo-wrap img{display:block;height:28px;width:auto}
+    h1{font-size:2.2rem;line-height:1.15;margin:0 0 12px}
+    h2{text-align:center;margin:36px 0 16px}
+    em{font-style:normal;color:#fff3c4}
+    a{display:inline-block;background:#00d89e;color:#10233f;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:99px;transition:opacity .2s}
+    a:hover{opacity:.9}
+    .hp{background:#fff;color:#10233f;border-radius:20px;padding:18px;max-width:18rem;margin:auto}
+    .j{border:1px solid #cfeee7;border-radius:10px;padding:10px;margin-top:8px}
+    .ok{background:#067f6d;color:#fff}
+    .g{display:flex;flex-wrap:wrap;gap:12px}
+    .c{flex:1 1 13rem;background:#fff;border:1px solid #d9f1ec;border-radius:16px;padding:20px}
+    .c b{display:block;font-size:1.1rem;margin-bottom:4px}
+    .end{text-align:center;background:#e6faf5;border-radius:24px;padding:28px;margin-top:32px}
+    .end a{background:#067f6d;color:#fff}
+    small{display:block;text-align:center;margin-top:20px;color:#4f6470}
+  </style>
+</head>
+<body>
+  <div class="w">
+    <div class="hero">
+      <div>
+        <!-- Pastikan file logo-zenwel.png ada di folder yang sama di GitHub -->
+        <div class="logo-wrap">
+          <img src="logo-zenwel.png" alt="Logo Zenwel">
+        </div>
+        <h1>Bisnis sedang tutup, <em>reservasi tetap bisa masuk</em></h1>
+        <p>Zenwel, aplikasi reservasi dan kasir untuk salon, spa, dan barbershop.</p>
+        <a class="wa" target="_blank" rel="noopener">Pelajari manfaatnya untuk bisnis Anda</a>
+      </div>
+      <div>
+        <div class="hp">
+          <b>Contoh: pilih jadwal</b>
+          <div class="j">10.00 · Potong rambut</div>
+          <div class="j ok">13.00 · Creambath ✓</div>
+          <div class="j">15.30 · Manicure</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>Kenapa bisnis Anda lebih mudah dikelola dengan Zenwel?</h2>
+    <div class="g">
+      <div class="c"><b>Booking online 24 jam</b>Pelanggan bisa pilih jadwal reservasi sendiri, kapan saja.</div>
+      <div class="c"><b>Pengingat jadwal layanan</b>Pelanggan akan diingatkan sebelum kedatangan.</div>
+      <div class="c"><b>Reservasi dan kasir</b>Dikelola dalam satu sistem yang mempermudah operasional bisnis.</div>
+    </div>
+
+    <div class="end">
+      <h2 style="margin-top:0">Mau lihat caranya?</h2>
+      <p>Saya Candra, Business Development Support wilayah Surabaya dan sekitarnya. Demo online atau offline di tempat gratis, 10 menit saja.</p>
+      <a class="wa" target="_blank" rel="noopener">Temukan solusi terbaik untuk bisnis Anda</a>
+    </div>
+
+    <small>Halaman kontak independen BD Support Surabaya, bukan situs resmi Zenwel.</small>
+  </div>
+
+  <script>
+    const NOMOR = "6288994194930";
+    const PESAN = "Halo Candra, saya habis lihat info Zenwel dan mau tanya manfaat serta solusi yang cocok buat bisnis saya. Bisa dibantu infonya?";
+    document.querySelectorAll(".wa").forEach(a => {
+      a.href = "https://wa.me/" + NOMOR + "?text=" + encodeURIComponent(PESAN);
+    });
+  </script>
+</body>
+</html>
